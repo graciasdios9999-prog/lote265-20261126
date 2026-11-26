@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-26",
+  "organization": "My organization",
+  "note": "Buffer YouTube connector caps regularVideo at 15 minutes, so these are the longest publishable cuts, not 90 minutes.",
+  "videos": [
+    {"file": "ia_disfraz.mp4", "channel": "IA AL ALCANCE", "theme": "aguara guazu, picozapato, ave lira, pez arquero, diablo espinoso, dragon de mar foliado, mono narigudo, fosa, tarsero"},
+    {"file": "fe_semilla.mp4", "channel": "Refugio en la Palabra", "theme": "semilla bajo tierra, oracion original"},
+    {"file": "cu_latido.mp4", "channel": "Anatomia del Engano", "theme": "nodo sinusal, ajo, oregano, albahaca, hibisco, comino"}
+  ]
+}
